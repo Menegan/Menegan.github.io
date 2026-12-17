@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+  <style>
+    svg{background:#000}
+    .layer{fill:#fff;opacity:0.95}
+    .far{animation:slide 24s linear infinite}
+    .mid{animation:slide 18s linear infinite}
+    .near{animation:slide 12s linear infinite}
+    @keyframes slide{from{transform:translateX(-10%)} to{transform:translateX(110%)}}
+    .group{transform-box:fill-box;transform-origin:center}
+  </style>
+  <rect width="100%" height="100%" fill="#000"/>
+  <g class="group far">
+    <circle class="layer" cx="100" cy="120" r="30"/>
+    <circle class="layer" cx="420" cy="60" r="22"/>
+    <circle class="layer" cx="760" cy="140" r="28"/>
+    <circle class="layer" cx="1020" cy="90" r="18"/>
+  </g>
+  <g class="group mid">
+    <rect class="layer" x="50" y="360" width="160" height="60" rx="8"/>
+    <rect class="layer" x="360" y="320" width="120" height="48" rx="6"/>
+    <rect class="layer" x="700" y="380" width="200" height="70" rx="10"/>
+  </g>
+  <g class="group near">
+    <circle class="layer" cx="200" cy="470" r="48"/>
+    <circle class="layer" cx="520" cy="500" r="36"/>
+    <circle class="layer" cx="850" cy="460" r="52"/>
+  </g>
+</svg>
